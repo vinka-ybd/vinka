@@ -1,8 +1,8 @@
 //Kode Membuat Constructor
 class Person{
-  String name ="irfan";
+  String name ="vinka";
   String? address;
-  final String country = "Banjarmasin";
+  final String country = "Palangkaraya";
 
   Person(String paramName, String praamAddress){
     name = paramName;
@@ -14,8 +14,8 @@ class Person{
 }
 //Menggunkan Constructor
 void main(){
-var person = Person("irfan", "Banjarmasin");
+var person = Person("vinka", "Palangkaraya");
 
-person.name = "irfan";
-person.sayHello("ivenk");
+person.name = "vinka";
+person.sayHello("yesya");
 }

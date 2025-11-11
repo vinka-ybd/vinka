@@ -1,16 +1,16 @@
-abstract class Ular {
-  void berbisa();
+abstract class Marmut {
+  void imut();
 }
 
-abstract class UlarCobra {
-  String getCobra();
+abstract class Marmutchewie {
+  String getchewie();
 }
 
-class Cobra implements Ular, UlarCobra {
-  String name = 'Cobra';
-  void berbisa() {
-    print('Ular $name sangat berbisa!');
+class Chewie implements Marmut, Marmutchewie {
+  String name = 'chewie';
+  void imut() {
+    print('Marmut $name imut!');
   }
 
-  String getCobra() => 'Cobra';
+  String getchewie() => 'Chewie';
 }

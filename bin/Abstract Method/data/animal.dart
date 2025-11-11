@@ -4,8 +4,8 @@ abstract class Animal{
   void run();
   }
 
-  class Ular extends Animal {
+  class marmut extends Animal {
     void run(){
-      print('Ular $name is mematok aman');
+      print('marmut $name very cute');
     }
   }

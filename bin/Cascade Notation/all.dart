@@ -7,17 +7,17 @@ class User{
 
 //void main(){
   //var user = User();
-  //user.username = "ivenk";
-  //user.name = "Irfan Hadi";
-  //user.email = "hadiirfan115@gmail.com";
+  //user.username = "yesya";
+  //user.name = "vinka yestasya";
+  //user.email = "vinkaybd@gmail.com";
 //}
 
 //Mnggunakan Cascade Notation
 //void main(){
   //var user = User()
-  //..username = "ivenk"
-  //..name = "Irfan Hadi"
-  //..email = "hadiirfan115@gmail.com";
+  //..username = "yesya"
+  //..name = "vinka yestasya"
+  //..email = "vinkaybd@gmail.com";
 //}
 
 //Kode Nullable Cascade Notation
@@ -27,8 +27,8 @@ User? createUser(){
 
 void main(){
   User? user = createUser()
-  ?..username = 'ivenk'
-  ..name = 'Irfan Hadi'
-  ..email = 'hadiirfan115@gmail.com';
+  ?..username = 'yesya'
+  ..name = 'vinka yestasya'
+  ..email = 'vinkaybd@gmail.com';
 
 }
